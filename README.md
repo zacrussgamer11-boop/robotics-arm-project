@@ -399,6 +399,51 @@ See the `LICENSE` file for additional information.
 
 ---
 
+## Files Needed to Recreate V1
+
+To recreate the completed V1 prototype, the main project files are:
+
+### Software
+
+- `project_info/V1 Complete/SOFTWARE/servo_controller/servo_controller.ino`
+  - Final Arduino program used to control the servo with an IR remote.
+
+### Circuit
+
+- `project_info/V1 Complete/HARDWARE/Circuit Schematics/Arm V1 Circuit Schematic.pdf`
+  - Wiring reference for the Arduino, IR receiver, and servo motor. **Make sure your hardware is configured to its specific ports**
+
+### Mechanical Parts
+
+Located in:
+
+`project_info/V1 Complete/HARDWARE/Mechanical/`
+
+This folder contains the 3D-printable STL files used to build the base and robotic joint.
+
+For the completed V1 build, use the latest revision of each component rather than the earlier prototype revisions.
+
+Joint V1.2
+Base Mount V1.3
+Arm V1 Circuit Schematic
+Software: servo_controller.ino
+
+
+### Additional Documentation
+
+- `project_info/Notes/BuildNotes.md`
+  - Documents mechanical revisions, printing issues, and design changes.
+
+- `project_info/Notes/CircuitNotes.md`
+  - Contains additional wiring information and notes about differences between the schematic and physical components.
+
+- `project_info/Notes/CodeNotes.md`
+  - Contains software development notes.
+
+Earlier STL revisions are included to document the development and iteration process and are not compatible to reproduce the final V1 prototype.
+
+---
+
 ## Final Note
 
 This project represents my first complete robotic joint system and served as a practical introduction to robotics, embedded programming, electronics, CAD, 3D printing, and hardware/software integration.
